@@ -1,0 +1,16 @@
+# Python & Virtual Environment
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Catatan: gravier_best_model.joblib SENGAJA TIDAK DI-IGNORE
+# agar model tetap masuk ke dalam repository GitHub sesuai instruksi Tugas Besar Part 3.
